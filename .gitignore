@@ -1,0 +1,37 @@
+# ---- Licensed PDK files (Synopsys SAED32/28) - never commit ----
+pdk/*
+!pdk/README.md
+*.lib
+*.tf
+*.tlu*
+
+# ---- HSPICE raw outputs (large / regenerable) ----
+*.tr[0-9]*
+*.st[0-9]*
+*.ic[0-9]*
+*.pa[0-9]*
+*.sw[0-9]*
+*.ac[0-9]*
+*.ms[0-9]*
+*.ma[0-9]*
+*.lis
+*.valog
+*.fsdb
+*.pvadir/
+# keep measurement files (*.mt0, *.mt1, ...) - they are small text tables
+
+# ---- Custom Compiler / OpenAccess database ----
+*.cdslck
+*.oa
+*.oa-
+*.oacache
+lib.defs
+cds.lib
+.synopsys_custom/
+*.log
+
+# ---- OS / editor ----
+.DS_Store
+Thumbs.db
+*~
+*.swp
