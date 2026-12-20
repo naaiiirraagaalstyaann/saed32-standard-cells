@@ -42,13 +42,13 @@ The full presentation (in Armenian) is in [`docs/presentation_hy.pdf`](docs/pres
 
 ![Inverter schematic](schematics/inv.png)
 
-### NAND2
+### NAND
 
 Two parallel PMOS pull-ups (M0, M1) and two series NMOS pull-downs (M3, M4).
 
 ![NAND2 schematic](schematics/nand2.png)
 
-### OR2
+### OR
 
 A NOR2 stage (series PMOS M0/M1, parallel NMOS M2/M3) followed by an output inverter (M4/M5).
 
